@@ -1,0 +1,94 @@
+{
+  "name": "Medication",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the medication"
+    },
+    "dosage": {
+      "type": "string",
+      "description": "Dosage amount (e.g., 500mg)"
+    },
+    "quantity": {
+      "type": "number",
+      "description": "Number of tablets per dose"
+    },
+    "time": {
+      "type": "string",
+      "description": "Time to take medication (HH:MM format)"
+    },
+    "meal_relation": {
+      "type": "string",
+      "enum": [
+        "before_breakfast",
+        "after_breakfast",
+        "before_lunch",
+        "after_lunch",
+        "before_dinner",
+        "after_dinner",
+        "anytime"
+      ],
+      "description": "When to take relative to meals"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Start date of medication course"
+    },
+    "end_date": {
+      "type": "string",
+      "format": "date",
+      "description": "End date of medication course"
+    },
+    "frequency": {
+      "type": "string",
+      "enum": [
+        "daily",
+        "weekly",
+        "twice_daily",
+        "thrice_daily"
+      ],
+      "description": "How often to take"
+    },
+    "weekly_day": {
+      "type": "string",
+      "enum": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "description": "Day for weekly medications"
+    },
+    "tablets_available": {
+      "type": "number",
+      "description": "Current number of tablets available"
+    },
+    "photo_url": {
+      "type": "string",
+      "description": "Photo of the medicine"
+    },
+    "is_critical": {
+      "type": "boolean",
+      "description": "Mark as critical/important medication"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    },
+    "patient_id": {
+      "type": "string",
+      "description": "ID of the patient this medication belongs to"
+    }
+  },
+  "required": [
+    "name",
+    "quantity",
+    "time",
+    "start_date"
+  ]
+}

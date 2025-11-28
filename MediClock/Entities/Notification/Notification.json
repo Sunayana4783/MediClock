@@ -1,0 +1,52 @@
+{
+  "name": "Notification",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "User this notification is for"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "missed_medicine",
+        "refill_reminder",
+        "daily_summary",
+        "emergency_alert",
+        "weekly_reminder"
+      ],
+      "description": "Type of notification"
+    },
+    "title": {
+      "type": "string",
+      "description": "Notification title"
+    },
+    "message": {
+      "type": "string",
+      "description": "Notification message"
+    },
+    "is_read": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether notification has been read"
+    },
+    "medication_id": {
+      "type": "string",
+      "description": "Related medication if applicable"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "high",
+        "urgent"
+      ],
+      "description": "Priority level"
+    }
+  },
+  "required": [
+    "type",
+    "title",
+    "message"
+  ]
+}

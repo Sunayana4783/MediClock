@@ -1,0 +1,78 @@
+{
+  "name": "UserProfile",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "Reference to the user"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "patient",
+        "guardian"
+      ],
+      "description": "User role in the app"
+    },
+    "name": {
+      "type": "string",
+      "description": "Full name"
+    },
+    "age": {
+      "type": "number",
+      "description": "Age of the user"
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "male",
+        "female",
+        "other"
+      ],
+      "description": "Gender"
+    },
+    "guardian_mobile": {
+      "type": "string",
+      "description": "Guardian's mobile number"
+    },
+    "guardian_name": {
+      "type": "string",
+      "description": "Guardian's name"
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "english",
+        "hindi",
+        "tamil",
+        "telugu",
+        "kannada",
+        "malayalam",
+        "bengali",
+        "marathi",
+        "gujarati"
+      ],
+      "default": "english",
+      "description": "Preferred language"
+    },
+    "breakfast_time": {
+      "type": "string",
+      "description": "Usual breakfast time"
+    },
+    "lunch_time": {
+      "type": "string",
+      "description": "Usual lunch time"
+    },
+    "dinner_time": {
+      "type": "string",
+      "description": "Usual dinner time"
+    },
+    "onboarding_complete": {
+      "type": "boolean",
+      "description": "Whether user has completed onboarding"
+    }
+  },
+  "required": [
+    "role"
+  ]
+}

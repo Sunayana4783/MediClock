@@ -1,0 +1,46 @@
+{
+  "name": "MedicationLog",
+  "type": "object",
+  "properties": {
+    "medication_id": {
+      "type": "string",
+      "description": "Reference to the medication"
+    },
+    "medication_name": {
+      "type": "string",
+      "description": "Name of the medication for quick reference"
+    },
+    "scheduled_time": {
+      "type": "string",
+      "description": "When medication was scheduled"
+    },
+    "scheduled_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of scheduled medication"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "taken",
+        "missed",
+        "delayed",
+        "pending"
+      ],
+      "description": "Status of medication intake"
+    },
+    "taken_at": {
+      "type": "string",
+      "description": "Actual time medication was taken"
+    },
+    "patient_id": {
+      "type": "string",
+      "description": "ID of the patient"
+    }
+  },
+  "required": [
+    "medication_id",
+    "scheduled_date",
+    "status"
+  ]
+}
